@@ -1,8 +1,8 @@
-# Hypertime: order and branching without an outside clock
+# Hypertime: evident order, causal directionality, and branching without an outside clock
 
-**Status, 2026-09-28.** [HYPER] Tyler Roost describes universempiternality
-as appearing to contain base realities like **hyperpheres** on an apparent
-two-dimensional grid, with Hyperspace and Hypertime as guessed axes. This
+**Status, 2026-09-28 (Updated 2026-10-12).** [HYPER] Tyler Roost describes universempiternality
+as appearing to contain base realities like **hyperspheres** on an apparent
+two-dimensional grid, with Hyperspace and Hypertime as axes. This
 repository investigates the second axis. “Appearing” is preserved: no
 physical observer, embedding, dimension, or completed map is established.
 
@@ -29,17 +29,31 @@ presentation at index 5 is not reachable merely because its number is
 larger. A reverse or tied-index advance is rejected. Thus the grid's
 vertical placement is weaker than an actual relation among realities.
 
-## Relation to other time and reality senses
+## Evident order, directionality, and causal dimensionality
 
 User-stated base-reality has internal temporal life; sempiternality and
-universempiternality were described as atemporal. A Hypertime index here
+universempiternality were described as atemporal. A Hypertime axis here
 orders a **presentation of relations among base-realities**, not moments
-inside one base-reality or moments of an atemporal whole. [OPEN] Whether
-this display axis can be interpreted as branching order, relative
-construction order, observer chronology, another order, or no intrinsic
-order at all requires a native rule and an observation contract. If the
-axis turns out to be only a drawing coordinate, its name must not be used
-to smuggle in a clock.
+inside one base-reality or moments of an atemporal whole.
+
+Tyler Roost defines Hypertime through three governing structural principles:
+1. **Evident order:** Order is not an arbitrary numerical index, clock tick,
+   or drawing coordinate; order is evident only through actual causal relatedness
+   between realities. Presentations lacking mutual causal connection have no
+   inherent precedence merely by occupying distinct coordinate values.
+2. **Directionality of causal relationships:** Causal relationships possess an
+   inherent asymmetry ($a \to b$). Cause and effect across reality presentations
+   cannot be reversed or collapsed into mutual simultaneity without an explicit
+   reversible physical or structural mechanism.
+3. **Dimensionality of causal relationships:** Causal relations are not confined
+   to a scalar, one-dimensional line ($\mathbb{Z}$ or $\mathbb{R}$). Causal relations
+   exhibit dimensionality—branching topologies, concurrency lattices, parallel
+   evolutions, and higher-dimensional dependency structures across realities.
+
+[OPEN] Connecting this finite frame's declared advances to physical dynamics or
+formal derivability requires a native rule and an observation contract. If an
+axis coordinate turns out to be only a drawing artifact, its name must not be used
+to smuggle in an outside clock.
 
 Tyler's statement “Realities are that which are observable” belongs to the
 new joint research frame. Hyperspace tests declared channels and bound

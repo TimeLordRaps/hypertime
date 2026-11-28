@@ -2,7 +2,7 @@
 
 On 2026-09-28 Tyler Roost stated: “Realities are that which are observable,
 universempiternality looks like a bunch of base realities in a grid, like
-hyperpheres that line up along what seems like just 2 dimensions, I would
+hyperspheres [correcting the original typo 'hyperpheres'] that line up along what seems like just 2 dimensions, I would
 guess hyperspace and hypertime.” This is USER-STATED and provisional where
 marked “looks like,” “seems,” and “guess.” The integer axis and advance
 relation are assistant-proposed [FRAME] interpretations, not observations.

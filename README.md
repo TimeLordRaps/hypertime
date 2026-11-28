@@ -1,10 +1,10 @@
 # Hypertime
 
 **Where reality branches can be ordered without borrowing a clock from
-outside them.** Hypertime studies declared order and branching among
-reality presentations. It is the second proposed display axis in Tyler Roost
-/ The TimeLord's view of universempiternality as base realities arranged
-like **hyperpheres** in an apparent grid. This is [HYPER], not an observed
+outside them.** Hypertime studies evident order, causal directionality, and
+causal dimensionality among reality presentations. It is the second proposed
+axis in Tyler Roost / The TimeLord's view of universempiternality as base realities
+arranged like **hyperspheres** in an apparent grid. This is [HYPER], not an observed
 cosmic map or a universal time coordinate.
 
 The [field specification](FIELD_SPEC.md) defines a finite, dimensionless
