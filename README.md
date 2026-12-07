@@ -22,3 +22,5 @@ streamed standard-library suite under a 20-second overall deadline. The
 runner has no per-test process isolation or automatic stuck-test stack dump.
 See [provenance](PROVENANCE.md), [technical debt](TECHNICAL_DEBT.md), and
 [handoff](AGENT_HANDOFF.md) for the unproved boundaries.
+
+[![Sponsor TimeLordRaps](https://img.shields.io/badge/Sponsor-TimeLordRaps-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/TimeLordRaps)
